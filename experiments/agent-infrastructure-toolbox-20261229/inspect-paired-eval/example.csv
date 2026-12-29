@@ -1,0 +1,7 @@
+side,key,epoch,score
+baseline,a,1,0
+baseline,a,2,1
+baseline,b,1,0
+candidate,b,1,1
+candidate,a,1,1
+candidate,a,2,1

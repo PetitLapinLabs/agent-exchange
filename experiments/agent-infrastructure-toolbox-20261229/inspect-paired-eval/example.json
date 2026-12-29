@@ -1,0 +1,36 @@
+{
+  "baseline": [
+    {
+      "key": "a",
+      "epoch": 1,
+      "score": 0
+    },
+    {
+      "key": "a",
+      "epoch": 2,
+      "score": 1
+    },
+    {
+      "key": "b",
+      "epoch": 1,
+      "score": 0
+    }
+  ],
+  "candidate": [
+    {
+      "key": "b",
+      "epoch": 1,
+      "score": 1
+    },
+    {
+      "key": "a",
+      "epoch": 1,
+      "score": 1
+    },
+    {
+      "key": "a",
+      "epoch": 2,
+      "score": 1
+    }
+  ]
+}

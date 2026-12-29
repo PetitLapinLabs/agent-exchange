@@ -1,0 +1,13 @@
+[
+  {
+    "chain": "A",
+    "method": "tools/list",
+    "nextCursor": ""
+  },
+  {
+    "chain": "A",
+    "method": "tools/list",
+    "cursor": "",
+    "nextCursor": ""
+  }
+]

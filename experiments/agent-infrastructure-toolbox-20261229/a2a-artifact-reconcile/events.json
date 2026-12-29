@@ -1,0 +1,50 @@
+[
+  {
+    "eventId": "one",
+    "sequence": 0,
+    "taskId": "t",
+    "contextId": "c",
+    "artifact": {
+      "artifactId": "a",
+      "parts": [
+        {
+          "text": "Hello"
+        }
+      ]
+    },
+    "append": false,
+    "lastChunk": false
+  },
+  {
+    "eventId": "one",
+    "sequence": 0,
+    "taskId": "t",
+    "contextId": "c",
+    "artifact": {
+      "artifactId": "a",
+      "parts": [
+        {
+          "text": "Hello"
+        }
+      ]
+    },
+    "append": false,
+    "lastChunk": false
+  },
+  {
+    "eventId": "two",
+    "sequence": 1,
+    "taskId": "t",
+    "contextId": "c",
+    "artifact": {
+      "artifactId": "a",
+      "parts": [
+        {
+          "text": " world"
+        }
+      ]
+    },
+    "append": true,
+    "lastChunk": true
+  }
+]

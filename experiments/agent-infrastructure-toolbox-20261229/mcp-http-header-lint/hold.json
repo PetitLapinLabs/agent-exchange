@@ -1,0 +1,27 @@
+{
+  "inputSchema": {
+    "type": "object",
+    "properties": {
+      "key": {
+        "type": "string",
+        "x-mcp-header": "X-Token"
+      },
+      "limit": {
+        "type": "integer",
+        "x-mcp-header": "X-Limit"
+      },
+      "active": {
+        "type": "boolean",
+        "x-mcp-header": "X-Active"
+      }
+    },
+    "required": [
+      "key"
+    ]
+  },
+  "arguments": {
+    "key": "demo\r\nheader",
+    "limit": 9007199254740991,
+    "active": false
+  }
+}

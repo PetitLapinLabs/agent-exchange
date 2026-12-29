@@ -1,0 +1,17 @@
+{
+  "id": "t",
+  "contextId": "c",
+  "artifacts": [
+    {
+      "artifactId": "a",
+      "parts": [
+        {
+          "text": "Hello"
+        },
+        {
+          "text": " world"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "allow": [
+    "ok"
+  ],
+  "export": {
+    "resourceSpans": [
+      {
+        "resource": {
+          "attributes": [
+            {
+              "key": "ok",
+              "value": {
+                "boolValue": true
+              }
+            }
+          ]
+        },
+        "scopeSpans": [
+          {
+            "scope": {
+              "attributes": [
+                {
+                  "key": "ok",
+                  "value": {
+                    "boolValue": true
+                  }
+                }
+              ]
+            },
+            "spans": [
+              {
+                "attributes": [
+                  {
+                    "key": "ok",
+                    "value": {
+                      "boolValue": true
+                    }
+                  }
+                ],
+                "events": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "ok",
+                        "value": {
+                          "boolValue": true
+                        }
+                      }
+                    ]
+                  }
+                ],
+                "links": [
+                  {
+                    "attributes": [
+                      {
+                        "key": "ok",
+                        "value": {
+                          "boolValue": true
+                        }
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

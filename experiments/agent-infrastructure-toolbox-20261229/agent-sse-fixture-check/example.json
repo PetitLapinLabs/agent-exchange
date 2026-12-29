@@ -1,0 +1,22 @@
+{
+  "stream": "﻿: hi\r\nid: A\rretry: 010\ndata: hé\r\ndata: two\r\n\r\nid: x\u0000y\ndata: ok\n\nid:\ndata:\n\nretry: ９\ndata: dropped",
+  "events": [
+    {
+      "event": "message",
+      "data": "hé\ntwo",
+      "id": "A"
+    },
+    {
+      "event": "message",
+      "data": "ok",
+      "id": "A"
+    },
+    {
+      "event": "message",
+      "data": "",
+      "id": ""
+    }
+  ],
+  "lastEventId": "",
+  "retry": "010"
+}
