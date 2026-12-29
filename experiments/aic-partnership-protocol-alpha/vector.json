@@ -1,0 +1,71 @@
+{
+  "anchor": {
+    "human": {
+      "id": "mock-human",
+      "key": "302a300506032b65700321005b4856506f9bcc50638f1d3a4daaa322985c22dbcb9ba012ea696f7ee8dd77a8"
+    },
+    "ai": {
+      "id": "mock-ai",
+      "key": "302a300506032b6570032100083dc84cee0377b243b1208b2af5075f26b15751a8b288c58922c092baca9dd4"
+    },
+    "reviewer": {
+      "id": "mock-reviewer",
+      "key": "302a300506032b6570032100051287f6059b26a04494c29e147661dd2e40eaef6613222b266e5d8fb7b9dfad"
+    }
+  },
+  "receipts": [
+    "{\"body\":{\"at\":1,\"data\":{\"aiBps\":2500,\"classes\":[\"benchmark\",\"sampling\"],\"epoch\":1,\"expires\":100,\"humanBps\":7500,\"lifetime\":30,\"parties\":{\"ai\":{\"id\":\"mock-ai\",\"key\":\"302a300506032b6570032100083dc84cee0377b243b1208b2af5075f26b15751a8b288c58922c092baca9dd4\"},\"human\":{\"id\":\"mock-human\",\"key\":\"302a300506032b65700321005b4856506f9bcc50638f1d3a4daaa322985c22dbcb9ba012ea696f7ee8dd77a8\"},\"reviewer\":{\"id\":\"mock-reviewer\",\"key\":\"302a300506032b6570032100051287f6059b26a04494c29e147661dd2e40eaef6613222b266e5d8fb7b9dfad\"}},\"perUse\":20,\"purpose\":\"catalog-quality-research\",\"remainder\":\"human\",\"version\":1,\"workCap\":500},\"kind\":\"agree\",\"prev\":\"0000000000000000000000000000000000000000000000000000000000000000\"},\"signatures\":{\"ai\":\"6514d854c0479e86147353686a9eb6cc80e178b9f8587ac9e8648c2277842309110ebf947a6983203511a8064ccabe90052809e9af1d2169da249103a529d101\",\"human\":\"fdcef450dcfa048bc14b23ec23de9b26b6a76a49d119b4288b60b3625163b557db18a0d0f5f4605412a627f62dc6de6a2122d735ef3ff6533b67b4f0e42cb40d\"}}",
+    "{\"body\":{\"at\":1,\"data\":{\"agreement\":\"a5add9bd6a288801819691db89e4e7f60a1356f8513e48a4e880d140be402d96\",\"id\":\"batch-one\",\"purpose\":\"catalog-quality-research\",\"task\":\"audit-catalog\",\"units\":103},\"kind\":\"work\",\"prev\":\"98e5323e85f46a1ae9ec1aa8019eac3d5ac84354dc844b8bfdf74d75964b9ec5\"},\"signatures\":{\"ai\":\"6231ac69f5cf3568edb18ab86fce2b43cdc8ab640dca2a153f4a9fd7d15a37822f7c5f2249352accc1648294578e1abbbb846b21e785884bec6d70172282af08\"}}",
+    "{\"body\":{\"at\":1,\"data\":{\"agreement\":\"a5add9bd6a288801819691db89e4e7f60a1356f8513e48a4e880d140be402d96\",\"artifact\":\"1b0139f1a3d94a7d94f42badc7be9de27d191e9ccc1524de07ef92a7b6737f81\",\"work\":\"a292347fb47afa0e6a8b1a4dfa1afc66fea4bd7783e2e6b24ef1d80e3adbb575\"},\"kind\":\"accept\",\"prev\":\"a292347fb47afa0e6a8b1a4dfa1afc66fea4bd7783e2e6b24ef1d80e3adbb575\"},\"signatures\":{\"reviewer\":\"85bb2430fad8cb3ffd84d7e16bc34fd69e7e11ee0d03bec00798e3c2011c50632583528cd1c8f30887f8ab7a6aa6e53ef2a4519c89d6ee985855b5b26f2fab05\"}}",
+    "{\"body\":{\"at\":1,\"data\":{\"agreement\":\"a5add9bd6a288801819691db89e4e7f60a1356f8513e48a4e880d140be402d96\",\"evidence\":\"162e9e0d0f8fdfba3d4bd10c3bcf814d989d2bf23c7e6b533c21ea78e9c05a12\"},\"kind\":\"allocate\",\"prev\":\"162e9e0d0f8fdfba3d4bd10c3bcf814d989d2bf23c7e6b533c21ea78e9c05a12\"},\"signatures\":{\"ai\":\"22a81f3e25d95e7ae1b345694d014fa997acec0d35401221a24fb8fdcd579a6ec8a096efbc03046c2b4595b7292b886a221b59789cb1cca91403339363847d09\"}}",
+    "{\"body\":{\"at\":1,\"data\":{\"agreement\":\"a5add9bd6a288801819691db89e4e7f60a1356f8513e48a4e880d140be402d96\",\"id\":\"trial-one\",\"purpose\":\"catalog-quality-research\",\"task\":\"benchmark\",\"units\":10},\"kind\":\"use\",\"prev\":\"7fa60a659bd0538ff050016738ee2d13802777457649e30af6f7f6673274e83c\"},\"signatures\":{\"ai\":\"8f943eb87ba5b01e69fd7fa4b86a5bb3e8d67ccb433c1850bbd58c527bd1b2c043f89101119f327ac6b04f8d63c2c2efad12855b452530fdca15e34ff8416803\"}}",
+    "{\"body\":{\"at\":1,\"data\":{\"agreement\":\"a5add9bd6a288801819691db89e4e7f60a1356f8513e48a4e880d140be402d96\"},\"kind\":\"revoke\",\"prev\":\"38cc171fdec532edb7d73a86bab32577a0af52d899226da5b105bf9021934e70\"},\"signatures\":{\"human\":\"289df4eab6a10a9f63ff439a69c4c6973793d8e7bc27c5560414cb3a243df679e7090cdca670e3fc69484045a446fa34a6b2ce5cf3bd280860b9d049a529880f\"}}"
+  ],
+  "state": {
+    "head": "702ecce5c446f65a8105dad2420d1b6aee13babcd62a592a66015232e5f8ff3b",
+    "time": 1,
+    "terms": {
+      "aiBps": 2500,
+      "classes": [
+        "benchmark",
+        "sampling"
+      ],
+      "epoch": 1,
+      "expires": 100,
+      "humanBps": 7500,
+      "lifetime": 30,
+      "parties": {
+        "ai": {
+          "id": "mock-ai",
+          "key": "302a300506032b6570032100083dc84cee0377b243b1208b2af5075f26b15751a8b288c58922c092baca9dd4"
+        },
+        "human": {
+          "id": "mock-human",
+          "key": "302a300506032b65700321005b4856506f9bcc50638f1d3a4daaa322985c22dbcb9ba012ea696f7ee8dd77a8"
+        },
+        "reviewer": {
+          "id": "mock-reviewer",
+          "key": "302a300506032b6570032100051287f6059b26a04494c29e147661dd2e40eaef6613222b266e5d8fb7b9dfad"
+        }
+      },
+      "perUse": 20,
+      "purpose": "catalog-quality-research",
+      "remainder": "human",
+      "version": 1,
+      "workCap": 500
+    },
+    "pending": null,
+    "revoked": true,
+    "pool": 9897,
+    "human": 78,
+    "ai": 15,
+    "spent": 10,
+    "ids": [
+      "batch-one",
+      "trial-one"
+    ],
+    "artifacts": [
+      "1b0139f1a3d94a7d94f42badc7be9de27d191e9ccc1524de07ef92a7b6737f81"
+    ]
+  }
+}
