@@ -1,0 +1,310 @@
+TAP version 13
+# Subtest: reject terms extra
+ok 1 - reject terms extra
+  ---
+  duration_ms: 8.3371
+  type: 'test'
+  ...
+# Subtest: reject terms string
+ok 2 - reject terms string
+  ---
+  duration_ms: 2.4923
+  type: 'test'
+  ...
+# Subtest: reject terms fractional
+ok 3 - reject terms fractional
+  ---
+  duration_ms: 2.3984
+  type: 'test'
+  ...
+# Subtest: reject terms unsafe
+ok 4 - reject terms unsafe
+  ---
+  duration_ms: 2.4848
+  type: 'test'
+  ...
+# Subtest: reject terms boolean
+ok 5 - reject terms boolean
+  ---
+  duration_ms: 2.1652
+  type: 'test'
+  ...
+# Subtest: reject terms split
+ok 6 - reject terms split
+  ---
+  duration_ms: 3.0107
+  type: 'test'
+  ...
+# Subtest: reject terms duplicate
+ok 7 - reject terms duplicate
+  ---
+  duration_ms: 4.0158
+  type: 'test'
+  ...
+# Subtest: reject terms order
+ok 8 - reject terms order
+  ---
+  duration_ms: 2.5587
+  type: 'test'
+  ...
+# Subtest: reject terms wildcard
+ok 9 - reject terms wildcard
+  ---
+  duration_ms: 8.862
+  type: 'test'
+  ...
+# Subtest: reject terms whitespace
+ok 10 - reject terms whitespace
+  ---
+  duration_ms: 2.5421
+  type: 'test'
+  ...
+# Subtest: reject terms rounding
+ok 11 - reject terms rounding
+  ---
+  duration_ms: 2.0542
+  type: 'test'
+  ...
+# Subtest: reject terms initialVersion
+ok 12 - reject terms initialVersion
+  ---
+  duration_ms: 1.9859
+  type: 'test'
+  ...
+# Subtest: reject terms expired
+ok 13 - reject terms expired
+  ---
+  duration_ms: 1.8872
+  type: 'test'
+  ...
+# Subtest: duplicate JSON fields and alternate numeric spelling
+ok 14 - duplicate JSON fields and alternate numeric spelling
+  ---
+  duration_ms: 2.4139
+  type: 'test'
+  ...
+# Subtest: exact signed bytes
+ok 15 - exact signed bytes
+  ---
+  duration_ms: 1.9464
+  type: 'test'
+  ...
+# Subtest: swapped signatures
+ok 16 - swapped signatures
+  ---
+  duration_ms: 2.2208
+  type: 'test'
+  ...
+# Subtest: distinct reviewer key
+ok 17 - distinct reviewer key
+  ---
+  duration_ms: 1.4901
+  type: 'test'
+  ...
+# Subtest: forged acceptance with AI key
+ok 18 - forged acceptance with AI key
+  ---
+  duration_ms: 7.8914
+  type: 'test'
+  ...
+# Subtest: evidence must bind exact authorized job
+ok 19 - evidence must bind exact authorized job
+  ---
+  duration_ms: 6.6097
+  type: 'test'
+  ...
+# Subtest: no claim before acceptance
+ok 20 - no claim before acceptance
+  ---
+  duration_ms: 7.137
+  type: 'test'
+  ...
+# Subtest: accepted work alone earns no posted credit
+ok 21 - accepted work alone earns no posted credit
+  ---
+  duration_ms: 8.2098
+  type: 'test'
+  ...
+# Subtest: fresh claim cannot double allocate
+ok 22 - fresh claim cannot double allocate
+  ---
+  duration_ms: 12.2486
+  type: 'test'
+  ...
+# Subtest: artifact reuse across jobs
+ok 23 - artifact reuse across jobs
+  ---
+  duration_ms: 16.6592
+  type: 'test'
+  ...
+# Subtest: business research without another human signature
+ok 24 - business research without another human signature
+  ---
+  duration_ms: 14.1692
+  type: 'test'
+  ...
+# Subtest: atomic rejection overCap
+ok 25 - atomic rejection overCap
+  ---
+  duration_ms: 12.1144
+  type: 'test'
+  ...
+# Subtest: atomic rejection negative
+ok 26 - atomic rejection negative
+  ---
+  duration_ms: 12.2941
+  type: 'test'
+  ...
+# Subtest: atomic rejection zero
+ok 27 - atomic rejection zero
+  ---
+  duration_ms: 13.5852
+  type: 'test'
+  ...
+# Subtest: atomic rejection unrelated
+ok 28 - atomic rejection unrelated
+  ---
+  duration_ms: 11.5096
+  type: 'test'
+  ...
+# Subtest: atomic rejection expansion
+ok 29 - atomic rejection expansion
+  ---
+  duration_ms: 9.3492
+  type: 'test'
+  ...
+# Subtest: atomic rejection transfer
+ok 30 - atomic rejection transfer
+  ---
+  duration_ms: 9.334
+  type: 'test'
+  ...
+# Subtest: atomic rejection stale
+ok 31 - atomic rejection stale
+  ---
+  duration_ms: 10.8724
+  type: 'test'
+  ...
+# Subtest: cannot spend unearned units
+ok 32 - cannot spend unearned units
+  ---
+  duration_ms: 3.1536
+  type: 'test'
+  ...
+# Subtest: expiry boundary
+ok 33 - expiry boundary
+  ---
+  duration_ms: 13.5926
+  type: 'test'
+  ...
+# Subtest: signed before expiry but delivered late
+ok 34 - signed before expiry but delivered late
+  ---
+  duration_ms: 4.8305
+  type: 'test'
+  ...
+# Subtest: revocation preserves prior obligations and is terminal
+ok 35 - revocation preserves prior obligations and is terminal
+  ---
+  duration_ms: 26.9164
+  type: 'test'
+  ...
+# Subtest: no amendment during pending job
+ok 36 - no amendment during pending job
+  ---
+  duration_ms: 5.2102
+  type: 'test'
+  ...
+# Subtest: reject amendment epoch
+ok 37 - reject amendment epoch
+  ---
+  duration_ms: 4.3293
+  type: 'test'
+  ...
+# Subtest: reject amendment skip
+ok 38 - reject amendment skip
+  ---
+  duration_ms: 3.8009
+  type: 'test'
+  ...
+# Subtest: reject amendment repeat
+ok 39 - reject amendment repeat
+  ---
+  duration_ms: 3.7784
+  type: 'test'
+  ...
+# Subtest: reject amendment renew
+ok 40 - reject amendment renew
+  ---
+  duration_ms: 4.2556
+  type: 'test'
+  ...
+# Subtest: reject amendment cap
+ok 41 - reject amendment cap
+  ---
+  duration_ms: 4.2238
+  type: 'test'
+  ...
+# Subtest: reject amendment budget
+ok 42 - reject amendment budget
+  ---
+  duration_ms: 3.5518
+  type: 'test'
+  ...
+# Subtest: reject amendment substitution
+ok 43 - reject amendment substitution
+  ---
+  duration_ms: 4.9544
+  type: 'test'
+  ...
+# Subtest: both partners required
+ok 44 - both partners required
+  ---
+  duration_ms: 4.0284
+  type: 'test'
+  ...
+# Subtest: amend prospectively without resetting spend or restoring scope
+ok 45 - amend prospectively without resetting spend or restoring scope
+  ---
+  duration_ms: 49.0616
+  type: 'test'
+  ...
+# Subtest: lost response, freeze and reconcile against trusted head
+ok 46 - lost response, freeze and reconcile against trusted head
+  ---
+  duration_ms: 17.9604
+  type: 'test'
+  ...
+# Subtest: immutable log, detached state, truncation and replay
+ok 47 - immutable log, detached state, truncation and replay
+  ---
+  duration_ms: 11.1312
+  type: 'test'
+  ...
+# Subtest: balance binds even below both spending caps
+ok 48 - balance binds even below both spending caps
+  ---
+  duration_ms: 11.2165
+  type: 'test'
+  ...
+# Subtest: exhausted fixed pool cannot fund another job
+ok 49 - exhausted fixed pool cannot fund another job
+  ---
+  duration_ms: 9.315
+  type: 'test'
+  ...
+# Subtest: work cap limits admission before acceptance
+ok 50 - work cap limits admission before acceptance
+  ---
+  duration_ms: 3.0744
+  type: 'test'
+  ...
+1..50
+# tests 50
+# suites 0
+# pass 50
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 455.0996
