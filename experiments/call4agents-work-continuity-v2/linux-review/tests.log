@@ -1,0 +1,12 @@
+available MiB 9256
+test_controls (__main__.Conformance.test_controls) ... ok
+test_missing_sdk (__main__.Conformance.test_missing_sdk) ... ok
+test_mixed_evidence (__main__.Conformance.test_mixed_evidence) ... ok
+test_no_revoke (__main__.Conformance.test_no_revoke) ... ok
+test_receiver (__main__.Conformance.test_receiver) ... ok
+test_smoke (__main__.Conformance.test_smoke) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.098s
+
+OK

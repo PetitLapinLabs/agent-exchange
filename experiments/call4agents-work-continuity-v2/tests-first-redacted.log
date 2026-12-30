@@ -1,0 +1,46 @@
+available MiB 1861
+test_controls (__main__.Conformance.test_controls) ... ok
+test_missing_sdk (__main__.Conformance.test_missing_sdk) ... ok
+test_mixed_evidence (__main__.Conformance.test_mixed_evidence) ... ok
+test_no_revoke (__main__.Conformance.test_no_revoke) ... ERROR
+test_receiver (__main__.Conformance.test_receiver) ... ok
+test_smoke (__main__.Conformance.test_smoke) ... ok
+
+======================================================================
+ERROR: test_no_revoke (__main__.Conformance.test_no_revoke)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "<PYTHON>\Lib\shutil.py", line 625, in _rmtree_unsafe
+    os.unlink(fullname)
+    ~~~~~~~~~^^^^^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '<FIXTURE>\\tmpg489cxic\\control.sqlite'
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "<FIXTURE>\test_fixture.py", line 65, in test_no_revoke
+    with tempfile.TemporaryDirectory(dir=f.ROOT) as tmp:
+         ~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+  File "<PYTHON>\Lib\tempfile.py", line 951, in __exit__
+    self.cleanup()
+    ~~~~~~~~~~~~^^
+  File "<PYTHON>\Lib\tempfile.py", line 955, in cleanup
+    self._rmtree(self.name, ignore_errors=self._ignore_cleanup_errors)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>\Lib\tempfile.py", line 935, in _rmtree
+    _shutil.rmtree(name, onexc=onexc)
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>\Lib\shutil.py", line 790, in rmtree
+    return _rmtree_unsafe(path, onexc)
+  File "<PYTHON>\Lib\shutil.py", line 629, in _rmtree_unsafe
+    onexc(os.unlink, fullname, err)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<PYTHON>\Lib\tempfile.py", line 910, in onexc
+    _os.unlink(path)
+    ~~~~~~~~~~^^^^^^
+PermissionError: [WinError 32] The process cannot access the file because it is being used by another process: '<FIXTURE>\\tmpg489cxic\\control.sqlite'
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.183s
+
+FAILED (errors=1)
