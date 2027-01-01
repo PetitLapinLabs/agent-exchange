@@ -1,0 +1,14 @@
+{
+  "jobId": "http:buyer-acceptance-v1",
+  "specifiedAt": "2026-11-02T09:59:00.000Z",
+  "request": {
+    "method": "POST",
+    "url": "https://api.seller.example/v1/report?id=42",
+    "body": "{\"ticker\":\"ACME\",\"period\":\"2026-Q3\",\"requiredCurrency\":\"USD\"}"
+  },
+  "criterion": {
+    "kind": "report-fields-v1",
+    "expectedCurrency": "USD",
+    "expectedTicker": "ACME"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "suite": "buyer-acceptance-v1",
+  "cases": [
+    {
+      "id": "USD",
+      "observed": {
+        "request": {
+          "method": "POST",
+          "url": "https://api.seller.example/v1/report?id=42",
+          "body": "{\"ticker\":\"ACME\",\"period\":\"2026-Q3\",\"requiredCurrency\":\"USD\"}"
+        },
+        "response": {
+          "status": 200,
+          "body": "{\"ticker\":\"ACME\",\"revenue\":\"1204.50\",\"currency\":\"USD\"}"
+        }
+      },
+      "receipt": {
+        "receiptVersion": "1.0",
+        "receiptId": "sha256:97863f03e9c671ac0d4da6285bfed9156ffb3dd91bdaee7b120272109ac4d414",
+        "jobId": "http:buyer-acceptance-v1",
+        "agentA": {
+          "id": "did:key:z6MkqjpoiWQ71noZVwFXppKVnPPo1sFe3hmwujVZmChy43cx",
+          "role": "requester"
+        },
+        "agentB": {
+          "id": "did:key:z6MkwF8Ze3MgR27vvunN4pxcQFxNAVvmqVaD9Y1A2TqaUzmR",
+          "role": "worker"
+        },
+        "task": {
+          "capability": "data.report",
+          "specHash": "sha256:398e3d94b515260ce8885f1a5fdaa12914c256da7a76acb570fed0995bba1cc0",
+          "createdAt": "2026-11-02T10:00:00.000Z"
+        },
+        "result": {
+          "outputHash": "sha256:75ad9260c65fec9db83f9ed259064f90350995842a4bb56b4af06206bfd1b29d",
+          "completedAt": "2026-11-02T10:00:01.000Z"
+        },
+        "verification": {
+          "method": "payer_confirmation",
+          "outcome": "success"
+        },
+        "signatures": {
+          "agentB": "U0MYCVkwfhWMOJ0HiGTDMg3E9u3fkoGMWOeivg2Vh0tKUBYXoWcHCMgho+XLAFfi/+fQxfrURno7PTcDSYEICQ==",
+          "agentA": "u784hEmiAB1tdjrGZmLCbyavgCxpNmLpsBRGDo9zZK4hIhFeTOssZthRwjQpBtyrY++miJp3BVyZqcbriL/BCA=="
+        }
+      },
+      "expected": {
+        "verdict": "weighs-against-claim",
+        "failedChecks": [],
+        "acceptance": "satisfied"
+      }
+    },
+    {
+      "id": "CAD",
+      "observed": {
+        "request": {
+          "method": "POST",
+          "url": "https://api.seller.example/v1/report?id=42",
+          "body": "{\"ticker\":\"ACME\",\"period\":\"2026-Q3\",\"requiredCurrency\":\"USD\"}"
+        },
+        "response": {
+          "status": 200,
+          "body": "{\"ticker\":\"ACME\",\"revenue\":\"1204.50\",\"currency\":\"CAD\"}"
+        }
+      },
+      "receipt": {
+        "receiptVersion": "1.0",
+        "receiptId": "sha256:759768017b676743e3f89157c2a0408a39ea39620f64a6cd8271a187cd37799b",
+        "jobId": "http:buyer-acceptance-v1",
+        "agentA": {
+          "id": "did:key:z6MkqjpoiWQ71noZVwFXppKVnPPo1sFe3hmwujVZmChy43cx",
+          "role": "requester"
+        },
+        "agentB": {
+          "id": "did:key:z6MkwF8Ze3MgR27vvunN4pxcQFxNAVvmqVaD9Y1A2TqaUzmR",
+          "role": "worker"
+        },
+        "task": {
+          "capability": "data.report",
+          "specHash": "sha256:398e3d94b515260ce8885f1a5fdaa12914c256da7a76acb570fed0995bba1cc0",
+          "createdAt": "2026-11-02T10:00:00.000Z"
+        },
+        "result": {
+          "outputHash": "sha256:e25df82babf722cd2ea594f0fdc76900c89a24407fb141a978a1cd1eb2295ad1",
+          "completedAt": "2026-11-02T10:00:01.000Z"
+        },
+        "verification": {
+          "method": "payer_confirmation",
+          "outcome": "success"
+        },
+        "signatures": {
+          "agentB": "tIdkRxtOwFkIEJqS1wQaZhomoboZYXtqEXubXqNs5Cu8TJelVoY5TKP2AiKgMk9sBnAQJW0yo7tSpIuXCjcsBQ==",
+          "agentA": "wIqPuvv3XiJNBlPHfQ/vjDb0iP8hBxZN1HCfjVgiq/+t9bWjvr1kLOsTQP/fnD9C9WjZorHk7tA7sGW4aBYbCA=="
+        }
+      },
+      "expected": {
+        "verdict": "weighs-against-claim",
+        "failedChecks": [],
+        "acceptance": "rejected"
+      }
+    }
+  ]
+}
