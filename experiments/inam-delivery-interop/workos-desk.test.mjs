@@ -1,0 +1,86 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {simulation} from './workos-desk.mjs';
+
+const denied = x => x.history.filter(r => r.event === 'DENIED').length;
+
+test('only DENIED history events count as denials',() => {
+  assert.equal(denied({note:'DENIED',history:[{event:'REQUESTED',note:'DENIED'}]}),0);
+  assert.equal(denied({note:'DENIED',history:[{event:'DENIED'}]}),1);
+});
+
+test('real HTTP, fresh WorkOS authorization and persisted desk transitions',async t => {
+  const s = await simulation();
+  t.after(s.close);
+  const {mock,token,call,desk,id,replacement} = s;
+  const status = async (expected,...args) => assert.equal((await call(...args)).status,expected);
+  await status(200);
+  await status(403,'',undefined,'opaque');
+  await status(404,'',undefined,undefined,{},id+'-missing');
+  await status(400,'',undefined,undefined,{Origin:'https://example.invalid'});
+  await status(400,'',undefined,undefined,{Cookie:'sid=test'});
+  await status(404,'/unknown');
+  await status(413,'/replace',{data:'x'.repeat(262144)});
+  await status(403,'',undefined,token({scope:undefined}));
+  await status(403,'/request',undefined,token({scope:'cfa:request'}));
+  await status(403,'/request',undefined,token({scope:'cfa:read'}));
+  mock.calls.length = 0;
+  await status(404,'',undefined,token({org_id:'org_B'}));
+  assert.equal(mock.calls.length,3);
+  assert.ok(mock.calls[1].endsWith('/organization_memberships/om_B'));
+  assert.ok(mock.calls[2].endsWith('/org_B/roles/operator'));
+  await status(401,'',undefined,token({exp:1}));
+  await status(401,'',undefined,token({sub_profile:{type:'ai_agent'}}));
+  mock.active = false;
+  await status(401);
+  mock.active = true;
+  for (const bad of [{aud:'wrong'},{token_type:'Bearer'},{sub:'user_B'},{exp:1.5}]) {
+    mock.introspection = bad;
+    await status(401);
+  }
+  mock.introspection = {};
+  mock.calls.length = 0;
+  await status(200,'/request');
+  assert.equal(mock.calls.length,3);
+  const pending = structuredClone(desk.get(id));
+  assert.equal(pending.state,'REQUESTED');
+  assert.equal(pending.queue.length,1);
+  await status(404,'/replace',replacement,token({org_id:'org_B'}));
+  assert.deepEqual(desk.get(id),pending);
+  mock.roleUnavailable = true;
+  await status(403,'/replace',replacement);
+  assert.deepEqual(desk.get(id),pending);
+  mock.roleUnavailable = false;
+  mock.status = 'inactive';
+  await status(403,'/replace',replacement);
+  mock.status = 'active';
+  mock.permissions = ['cfa:read','cfa:request'];
+  await status(403,'/replace',replacement);
+  mock.permissions.push('cfa:replace');
+  mock.roles = [];
+  await status(403,'/replace',replacement);
+  mock.roles = [{slug:'operator'}];
+  await status(403,'/replace',replacement,token({scope:'cfa:read'}));
+  assert.deepEqual(desk.get(id),pending);
+  const invalid = {deliveryCase:{},envelope:{}};
+  await status(409,'/replace',invalid);
+  const rejected = structuredClone(desk.get(id));
+  assert.equal(rejected.state,'REQUESTED');
+  assert.deepEqual(rejected.queue,pending.queue);
+  assert.ok(denied(rejected) > denied(pending));
+  mock.calls.length = 0;
+  await status(200,'/replace',replacement);
+  assert.equal(mock.calls.length,3);
+  const closed = structuredClone(desk.get(id));
+  assert.equal(closed.state,'CLOSED');
+  assert.equal(closed.queue.length,1);
+  assert.deepEqual(await (await call()).json(),closed);
+  await status(200,'/replace',replacement);
+  const replayed = structuredClone(desk.get(id));
+  assert.equal(replayed.state,'CLOSED');
+  assert.equal(denied(replayed),denied(closed));
+  await status(409,'/replace',{...replacement,deliveryCase:{...replacement.deliveryCase,correction:'different'}});
+  const conflict = desk.get(id);
+  assert.equal(conflict.state,'CLOSED');
+  assert.ok(denied(conflict) > denied(replayed));
+});
